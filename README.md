@@ -1,2 +1,3 @@
 # AdaptiveDynamics_Underuse_Overuse
-Supporitng data for Shibasaki et al., which applies adaptive dynamics to the over- and underuse problems
+This repository provides the programming code to generate the figures  and simulation results in Shibasaki et al (submitted).
+Two files are available: one in IPNB (jupyternotebook) and the other in HTML.
